@@ -1,0 +1,96 @@
+{
+  "asset_id": "HumanMale_G2O_v2",
+  "bone_count": 28,
+  "bones": [
+    "Hips",
+    "Spine",
+    "Chest",
+    "UpperChest",
+    "Neck",
+    "Head",
+    "LeftShoulder",
+    "LeftUpperArm",
+    "LeftLowerArm",
+    "LeftHand",
+    "LeftThumbProximal",
+    "LeftIndexProximal",
+    "LeftMiddleProximal",
+    "RightShoulder",
+    "RightUpperArm",
+    "RightLowerArm",
+    "RightHand",
+    "RightThumbProximal",
+    "RightIndexProximal",
+    "RightMiddleProximal",
+    "LeftUpperLeg",
+    "LeftLowerLeg",
+    "LeftFoot",
+    "LeftToes",
+    "RightUpperLeg",
+    "RightLowerLeg",
+    "RightFoot",
+    "RightToes"
+  ],
+  "base_tris": 5570,
+  "base_verts": 2987,
+  "base_meshes": {
+    "Body_Head": {
+      "tris": 1176,
+      "verts": 617
+    },
+    "Body_Eyes": {
+      "tris": 200,
+      "verts": 104
+    },
+    "Hair_Short": {
+      "tris": 206,
+      "verts": 112
+    },
+    "Body_Torso": {
+      "tris": 1472,
+      "verts": 779
+    },
+    "Body_Hands": {
+      "tris": 784,
+      "verts": 424
+    },
+    "Body_Legs": {
+      "tris": 640,
+      "verts": 354
+    },
+    "Body_Feet": {
+      "tris": 688,
+      "verts": 364
+    },
+    "Body_Underwear": {
+      "tris": 404,
+      "verts": 233
+    }
+  },
+  "attire_tris": 2116,
+  "attire_verts": 1217,
+  "attire_meshes": {
+    "Attire_Tunic": {
+      "tris": 448,
+      "verts": 256
+    },
+    "Attire_Belt": {
+      "tris": 216,
+      "verts": 144
+    },
+    "Attire_Trousers": {
+      "tris": 816,
+      "verts": 437
+    },
+    "Attire_Boots": {
+      "tris": 476,
+      "verts": 280
+    },
+    "Attire_Bracers": {
+      "tris": 160,
+      "verts": 100
+    }
+  },
+  "combined_tris": 7686,
+  "unweighted_vertices": 0
+}

@@ -1,0 +1,77 @@
+{
+  "asset_id": "HumanMale_G2O_v2",
+  "description": "Production v2 low-poly male anatomical base body + tailored modular medieval attire calibrated to Oblivion 1.80m S-curve proportions, built from a welded quad cage with Cycles Normal/AO baking and Unity 28-bone Humanoid rigging (zero generative AI, zero copied assets).",
+  "seed": 20060320,
+  "target_height_m": 1.80,
+  "poly_budget_tris": {
+    "base_body_target": [2400, 3500],
+    "modular_attire_target": [1400, 2200],
+    "combined_total_max": 5800
+  },
+  "oblivion_reference_landmarks_m": {
+    "sole_z": 0.000,
+    "ankle_z": 0.140,
+    "ankle_cy": 0.055,
+    "mid_calf_z": 0.320,
+    "mid_calf_cy": 0.036,
+    "knee_z": 0.490,
+    "knee_cy": 0.022,
+    "mid_thigh_z": 0.660,
+    "mid_thigh_cy": 0.006,
+    "hips_z": 0.860,
+    "hips_cy": 0.014,
+    "waist_z": 1.060,
+    "waist_cy": -0.012,
+    "chest_z": 1.340,
+    "chest_cy": -0.012,
+    "shoulders_z": 1.405,
+    "neck_base_z": 1.465,
+    "chin_z": 1.540,
+    "crown_z": 1.800,
+    "head_height_m": 0.258,
+    "chest_width_m": 0.376,
+    "shoulder_width_m": 0.396,
+    "arm_span_m": 1.660
+  },
+  "skeleton": {
+    "armature_name": "HumanoidRig",
+    "unity_humanoid_bones": [
+      "Hips", "Spine", "Chest", "UpperChest", "Neck", "Head",
+      "LeftShoulder", "LeftUpperArm", "LeftLowerArm", "LeftHand",
+      "LeftThumbProximal", "LeftIndexProximal", "LeftMiddleProximal",
+      "RightShoulder", "RightUpperArm", "RightLowerArm", "RightHand",
+      "RightThumbProximal", "RightIndexProximal", "RightMiddleProximal",
+      "LeftUpperLeg", "LeftLowerLeg", "LeftFoot", "LeftToes",
+      "RightUpperLeg", "RightLowerLeg", "RightFoot", "RightToes"
+    ]
+  },
+  "modular_meshes": {
+    "base": [
+      "Body_Head",
+      "Body_Eyes",
+      "Hair_Short",
+      "Body_Torso",
+      "Body_Hands",
+      "Body_Legs",
+      "Body_Feet",
+      "Body_Underwear"
+    ],
+    "attire": [
+      "Attire_Tunic",
+      "Attire_Belt",
+      "Attire_Trousers",
+      "Attire_Boots",
+      "Attire_Bracers"
+    ]
+  },
+  "outputs": {
+    "textures_dir": "S:/RPGCK/rpgck/Assets/Models/Characters/HumanMale_G2O/Textures",
+    "fbx_base": "S:/RPGCK/rpgck/Assets/Models/Characters/HumanMale_G2O/RPGCK_HumanMale_Base.fbx",
+    "fbx_attire": "S:/RPGCK/rpgck/Assets/Models/Characters/HumanMale_G2O/RPGCK_HumanMale_MedievalAttire.fbx",
+    "fbx_modular": "S:/RPGCK/rpgck/Assets/Models/Characters/HumanMale_G2O/RPGCK_HumanMale_Modular.fbx",
+    "render_turnaround": "S:/RPGCK/passdown/human_male_g2o/01_base_body_turnaround.png",
+    "render_closeup": "S:/RPGCK/passdown/human_male_g2o/02_head_and_torso_closeup.png",
+    "render_attire_poses": "S:/RPGCK/passdown/human_male_g2o/03_modular_attire_and_poses.png",
+    "report_json": "S:/RPGCK/Design/Reports/human_male_g2o_report.json"
+  }
+}

@@ -1,0 +1,8 @@
+*.blend1
+*.blend2
+*.fbm/
+__pycache__/
+*.pyc
+.DS_Store
+Thumbs.db
+desktop.ini
